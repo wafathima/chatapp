@@ -1,6 +1,6 @@
 # 💬 EnChat – Real-Time Chat Application
 
-A modern real-time messaging application built to provide seamless and interactive communication. EnChat focuses on secure conversations, real-time message delivery, and an enhanced user experience with additional privacy features.
+A modern real-time messaging application designed to make communication seamless, interactive, and secure. EnChat provides instant messaging with additional privacy features and an intuitive user experience.
 
 ## ✨ Features
 
@@ -15,40 +15,20 @@ A modern real-time messaging application built to provide seamless and interacti
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Next.js | Frontend |
-| TypeScript | Type safety |
-| Node.js | Backend runtime |
-| Express.js | REST API |
-| Socket.IO | Real-time communication |
-| PostgreSQL | Database |
+- **Frontend:** Next.js, TypeScript
+- **Backend:** Node.js, Express.js
+- **Real-Time Communication:** Socket.IO
+- **Database:** PostgreSQL
 
-## 📂 Project Structure
 
-```text
-EnChat/
-├── frontend/
-│   ├── src/
-│   └── public/
-├── backend/
-│   ├── src/
-│   └── package.json
-└── README.md
-```
+## 🌐 Live Demo
 
-## 🔮 Future Improvements
+[View EnChat Live]((https://enchatfrontend.vercel.app/))
 
-- Message read receipts
-- Voice and video calling
-- File and media sharing
-- Push notifications
-- Enhanced end-to-end encryption
 
 ## 👩‍💻 Developer
 
-**Wafa Fathima**
-
+**Wafa Fathima**  
 Full Stack Developer
 
 ⭐ If you find this project interesting, consider giving it a star!
